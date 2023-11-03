@@ -1,0 +1,6 @@
+#ACCESS 
+
+[3:58 p.m., 2023-11-02] Joseph Jay Williams Wuk: There's a very detailed loom video somwehre, I think emailed to Anna Rafferty, specifying what to do submit. Not just a publication, it would thoroughly help you understand algorithms, problems that. come up.
+[4:01 p.m., 2023-11-02] Joseph Jay Williams Wuk: Just keep in mind when you read tiny.cc/binfd, that you don't scare instructors/beh scientists with eeverything that could go wrong.you emphasize you just have to look at differen false positive rate, lower power. but you do scare the methodologists- Tong, Fred, statisticians, machine learning people- they can make the algorithm better, the analysis better.
+[4:02 p.m., 2023-11-02] Joseph Jay Williams Wuk: Also TS postdiff PDF is Key- it's way better than TS as it incorporates some traditional experimentation. THAT is what I'd tell instructors & soc beh scientists to use. and the c 'small difference' parameter is exactly kind of #OpinionatedInterface. 
+Add this to an important note somewhere, LinkAndScreenshot?
